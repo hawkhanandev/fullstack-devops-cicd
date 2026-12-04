@@ -1,0 +1,8 @@
+# Editor settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.pem
+*.key
